@@ -5,9 +5,7 @@
 </div>
 
 ## 📊 My Github Stats:
-<div align="center">
-  [![HisyamRMDN's GitHubCard](https://githubcard.com/HisyamRMDN.svg?d=Y4j6Am2ZlkD8)](https://githubcard.com/HisyamRMDN/card?utm_source=github&utm_medium=readme)
-</div>
+[![HisyamRMDN's GitHubCard](https://githubcard.com/HisyamRMDN.svg?d=Y4j6Am2ZlkD8)](https://githubcard.com/HisyamRMDN/card?utm_source=github&utm_medium=readme)
 
 ###
 
