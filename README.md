@@ -6,7 +6,7 @@
 
 ## 📊 My Github Stats:
 <div align="center">
-  ![GitHub stats](https://167.233.135.161:8083/card?user=HisyamRMDN)
+  [![HisyamRMDN's GitHubCard](https://githubcard.com/HisyamRMDN.svg?d=Y4j6Am2ZlkD8)](https://githubcard.com/HisyamRMDN/card?utm_source=github&utm_medium=readme)
 </div>
 
 ###
